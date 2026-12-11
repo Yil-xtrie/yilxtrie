@@ -1,0 +1,12 @@
+---
+import Portfolio from '../layouts/Portfolio.astro';
+import { getPage } from '../utils/portfolio';
+Astro.response.status = 404;
+const page = await getPage('404');
+---
+<Portfolio page={page} missing>
+  <section class="missing frame">
+    <span aria-hidden="true">404</span>
+    <h1>{page.title}</h1><p>{page.description}</p><a class="button" href="/">← Go to homepage</a>
+  </section>
+</Portfolio>

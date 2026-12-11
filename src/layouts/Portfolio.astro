@@ -1,0 +1,72 @@
+---
+import { getMenu, getSiteSettings } from 'emdash';
+import { EmDashBodyEnd, EmDashBodyStart, EmDashHead } from 'emdash/ui';
+import { createPublicPageContext } from 'emdash/page';
+import { Font } from 'astro:assets';
+import { getPage, type Page } from '../utils/portfolio';
+import seed from '../../seed/seed.json';
+import '../styles/portfolio.css';
+
+interface Props { page: Pick<Page, 'title' | 'description' | 'seo_title' | 'seo_description' | 'seo_image'>; missing?: boolean; home?: Page; }
+const { page, missing = false } = Astro.props;
+const [primary, social, settings, home] = await Promise.all([
+  getMenu('primary'), getMenu('social'), getSiteSettings(), Astro.props.home ?? getPage('home'),
+]);
+const nav = primary?.items.length ? primary.items : seed.menus[0].items;
+const socials = social?.items.length ? social.items : seed.menus[1].items;
+const email = socials.find(item => item.url?.startsWith('mailto:'))?.url || 'mailto:yilxtrie@gmail.com';
+const name = settings?.title || 'Yil Xtrie';
+const canonical = new URL(Astro.url.pathname === '/home' ? '/' : Astro.url.pathname, Astro.site);
+const description = page.seo_description || page.description;
+const title = page.seo_title || `${page.title} — ${name}`;
+const key = page.seo_image?.meta?.storageKey;
+const image = page.seo_image?.src || (typeof key === 'string' ? Astro.locals.emdash?.getPublicMediaUrl?.(key) : undefined);
+const context = createPublicPageContext({
+  Astro, kind: 'custom', pageType: 'website',
+  title, description, canonical: canonical.href,
+  image: image ? new URL(image, Astro.site).href : undefined,
+  seo: { robots: missing ? 'noindex, follow' : undefined },
+  siteName: name,
+});
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050505" />
+    <link rel="icon" href="/brand.png" />
+    <Font cssVariable="--font-body" preload />
+    <title>{title}</title>
+    <EmDashHead page={context} />
+  </head>
+  <body>
+    <EmDashBodyStart page={context} />
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-nav frame">
+      <a href="/" aria-label={`${name} home`}><img width="108" height="34" src="/brand.png" alt={name} /></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span><span></span></button>
+      <nav id="primary-nav" aria-label="Primary">
+        {nav.map(item => <a href={item.url} aria-current={Astro.url.pathname === item.url ? 'page' : undefined}>{item.label}</a>)}
+      </nav>
+    </header>
+    <main id="main-content"><slot /></main>
+    <footer id="contact" class="footer">
+      <div class="footer-panel">
+        <p class="eyebrow">Reach out anytime</p>
+        <h2 data-reveal>{home.footer_title || 'Let’s Stay Connected'}</h2>
+        <p>{home.footer_body}</p>
+        <a class="button glow" href="/contact">↗ Contact Me</a>
+        <nav aria-label="Social links" class="social-links">
+          {socials.filter(item => item.label !== 'Email').map(item => <a href={item.url}>{item.label}</a>)}
+        </nav>
+        <a href={email}>{email.slice(7)}</a>
+      </div>
+      <div class="wordmark" aria-hidden="true">–Yil Xtrie–</div>
+    </footer>
+    <EmDashBodyEnd page={context} />
+    <script>
+      import '../utils/interactions';
+    </script>
+  </body>
+</html>

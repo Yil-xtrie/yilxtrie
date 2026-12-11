@@ -1,0 +1,15 @@
+---
+import Portfolio from '../../layouts/Portfolio.astro';
+import ProjectTile from '../../components/ProjectTile.astro';
+import { getPage, getProjects } from '../../utils/portfolio';
+const [page, projects] = await Promise.all([getPage('projects'), getProjects()]);
+---
+<Portfolio page={page}>
+  <section class="frame route-section" id="project-details">
+    <header class="section-head"><p class="pill">{page.eyebrow}</p><h1>{page.title}</h1>
+      <div class="actions"><a class="button light" href="/contact">Contact Me</a><a class="button" href="https://www.artstation.com/yilxtrie">Full 3D Showcase ↗</a><a class="button" href="https://www.behance.net/yilxtrie">Behance ↗</a></div>
+    </header>
+    <div class="project-grid" id="project-list" data-project-list>{projects.map((project, index) => <ProjectTile project={project} priority={index < 2} />)}</div>
+    {projects.length > 4 && <div class="center load-more"><button class="button glow" type="button" data-load-projects aria-controls="project-list" hidden>Load More</button></div>}
+  </section>
+</Portfolio>

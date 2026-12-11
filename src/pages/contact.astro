@@ -1,0 +1,35 @@
+---
+import Portfolio from '../layouts/Portfolio.astro';
+import { env } from 'cloudflare:workers';
+import { getPage } from '../utils/portfolio';
+import captured from '../data/framer.json';
+const page = await getPage('contact');
+const siteKey = (env as { TURNSTILE_SITE_KEY?: string }).TURNSTILE_SITE_KEY;
+---
+<Portfolio page={page}>
+  <section class="frame route-section contact-grid" id="contact-form">
+    <div>
+      <p class="pill">Contact</p><h1>{page.title}</h1><p class="lede">{page.description}</p>
+      <div class="stats">{page.stats?.map(stat => <div class="panel"><strong>{stat.title}</strong><span>{stat.body}</span></div>)}</div>
+      {page.phone?.startsWith('tel:') && <p>Prefer to book a call? <a href={page.phone}>Call Me at {page.phone.slice(4)}</a></p>}
+      <blockquote class="panel"><strong>{page.testimonial_author}</strong><p>{page.testimonial_company}</p><p>{page.testimonial_body}</p></blockquote>
+    </div>
+    <form class="panel contact-form" action="/api/contact" method="post">
+      <label>Name <input required name="name" autocomplete="name" maxlength="120" /></label>
+      <label>Email <input required name="email" type="email" autocomplete="email" maxlength="254" /></label>
+      <label>Website (optional) <input name="website" type="url" autocomplete="url" maxlength="500" /></label>
+      <label>Budget <select name="budget" required><option value="">Select Budget…</option>{captured.contact.budgets.map(budget => <option>{budget}</option>)}</select></label>
+      <label>Message <textarea required name="message" rows="5" maxlength="5000"></textarea></label>
+      {siteKey ? <div class="cf-turnstile" data-sitekey={siteKey} data-action="contact" data-theme="dark"></div> : <p>Use the email link below to get in touch.</p>}
+      <button type="submit" class="button light" disabled={!siteKey}>Send Your Message</button>
+      <p class="form-status" role="status" aria-live="polite">{Astro.url.searchParams.get('sent') === '1' ? 'Your message was sent.' : ''}</p>
+      <p>We will reach out to you within 24hrs.</p>
+      <a href="mailto:yilxtrie@gmail.com">yilxtrie@gmail.com</a>
+    </form>
+    {siteKey && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+  </section>
+</Portfolio>
+<script>
+  import { enhanceContactForm } from '../utils/contact-form';
+  enhanceContactForm();
+</script>

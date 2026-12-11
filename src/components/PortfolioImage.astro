@@ -1,0 +1,12 @@
+---
+import { Image } from 'emdash/ui';
+import type { Media } from '../utils/portfolio';
+interface Props { image?: Media; alt?: string; priority?: boolean; width?: number; }
+const { image, alt, priority = false, width = 1000 } = Astro.props;
+const outputWidth = image?.width && image.height ? Math.min(width, image.width) : undefined;
+const outputHeight = outputWidth && image?.width && image.height
+  ? Math.round(outputWidth * image.height / image.width)
+  : undefined;
+---
+{image?.id ? <Image image={{ ...image, id: image.id, provider: image.provider ?? 'local', alt: alt ?? image.alt ?? '' }} width={outputWidth} height={outputHeight} priority={priority} /> :
+  image?.src && <img src={image.src} alt={alt ?? image.alt ?? ''} loading={priority ? 'eager' : 'lazy'} decoding="async" />}

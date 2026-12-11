@@ -1,0 +1,8 @@
+# Copy into .dev.vars for local testing. Use separate values for each Worker environment.
+EMDASH_ENCRYPTION_KEY=
+TURNSTILE_SITE_KEY=
+TURNSTILE_SECRET_KEY=
+TURNSTILE_EXPECTED_HOST=
+RESEND_API_KEY=
+CONTACT_FROM=
+CURSOR_SWARM=false

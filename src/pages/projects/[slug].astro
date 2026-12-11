@@ -1,0 +1,28 @@
+---
+import Portfolio from '../../layouts/Portfolio.astro';
+import PortfolioImage from '../../components/PortfolioImage.astro';
+import ProjectTile from '../../components/ProjectTile.astro';
+import { getProject, getProjects, webLink } from '../../utils/portfolio';
+const project = await getProject(Astro.params.slug ?? '');
+if (!project) return Astro.rewrite('/404');
+const projects = await getProjects();
+const related = [...new Set([...(project.related?.map(row => row.title) ?? []), ...projects.map(row => row.slug)])]
+  .flatMap(slug => slug === project.slug ? [] : projects.find(row => row.slug === slug) ?? []).slice(0, 2);
+const facts = [['Services', project.services], ['Tools', project.tools], ['Value', project.value], ['Timeline', project.timeline]];
+const live = webLink(project.live);
+---
+<Portfolio page={project}>
+  <article class="frame route-section" id="project-detailed">
+    <div class="detail-intro">
+      <div><div class="tags">{project.tags?.map(tag => <span>{tag.title}</span>)}</div><h1>{project.title}</h1>
+        {project.description && <p class="lede">{project.description}</p>}
+        <div class="actions"><a class="button light" href="/contact">Contact Me</a>{live && <a class="button" href={live}>Site Preview ↗</a>}</div>
+      </div>
+      <dl class="panel facts">{facts.filter(([, value]) => value).map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+    </div>
+    <div class="detail-cover"><PortfolioImage image={project.cover} priority width={1440} /></div>
+    {!!project.gallery?.length && <section class="showcase"><h2 data-reveal>Showcase</h2>{project.gallery.map(row => <figure><PortfolioImage image={row.image} width={1440} />{(row.title || row.body) && <figcaption><h3>{row.title}</h3><p>{row.body}</p></figcaption>}</figure>)}</section>}
+    <div class="center"><a class="button glow" href="#projects">Other Projects ↓</a></div>
+  </article>
+  {!!related.length && <section class="frame section" id="projects"><header class="section-head"><p class="pill">Projects</p><h2 data-reveal>Other Projects</h2></header><div class="project-grid">{related.map(row => <ProjectTile project={row} />)}</div></section>}
+</Portfolio>

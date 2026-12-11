@@ -1,0 +1,69 @@
+---
+import Portfolio from '../layouts/Portfolio.astro';
+import PortfolioImage from '../components/PortfolioImage.astro';
+import ProjectTile from '../components/ProjectTile.astro';
+import { getPage, getProjects } from '../utils/portfolio';
+import captured from '../data/framer.json';
+import { env } from 'cloudflare:workers';
+const [home, projects] = await Promise.all([getPage('home'), getProjects()]);
+const hero = captured.home.heroSlugs.flatMap(slug => projects.find(project => project.slug === slug) ?? []);
+const swarm = (env as { CURSOR_SWARM?: string }).CURSOR_SWARM === 'true';
+---
+<Portfolio page={home} home={home}>
+  <section class="hero" id="hero-section">
+    <div class="hero-art" aria-hidden="true"><PortfolioImage image={home.image} priority width={1440} /><i></i><i></i><i></i></div>
+    <div class="frame hero-grid" id="one">
+      <div class="hero-copy"><p class="pill">{home.eyebrow}</p><div class="hero-heading"><h1>{home.title}</h1><a class="hero-heading-link" href="/projects" aria-label="Explore projects">↗</a></div><p class="lede">{home.description}</p>
+        <div class="actions"><a class="button" href="/projects">See All Projects</a><a class="button light" href="/contact">Contact Now</a></div>
+      </div>
+      <div class="hero-notes" aria-hidden="true">{captured.home.hero.filter(line => line.startsWith('“')).map(line => <span>{line}</span>)}</div>
+      <div class="hero-tiles">{[hero.slice(0, 2), hero.slice(2, 4)].map(column => <div>{column.map(project => <ProjectTile project={project} hero priority />)}</div>)}</div>
+    </div>
+  </section>
+  <section class="frame section" id="about-me">
+    <div class="about-grid" id="about-me-1">
+      <article class="panel profile" data-reveal>
+        <div class="portrait"><PortfolioImage image={home.profile} width={700} /><span><i></i>Available for work</span></div>
+        <h2>{home.intro_title}</h2><p>{home.intro_description}</p>
+        <div class="social-links"><a href="https://www.linkedin.com/in/yil-xtrie/">LinkedIn</a><a href="https://www.behance.net/yilxtrie">Behance</a><a href="https://www.artstation.com/yilxtrie">ArtStation</a></div>
+        <a class="button" href="/contact">Connect with me</a>
+      </article>
+      <div data-reveal id="about-me-2"><p class="pill">About me</p><h2>{home.about_title}</h2>{home.about?.map(row => <p>{row.body}</p>)}<div class="tags">{home.skills?.map(skill => <span>{skill.title}</span>)}</div></div>
+    </div>
+    <h2 class="center subsection" data-reveal>Recent Experiences</h2>
+    <div class="stack experience">{home.experience?.map((row, index) => <article class="panel experience-row" style={`--stack-offset:${index * 9}px`}>
+      <PortfolioImage image={row.image} width={96} /><div><h3>{row.title}</h3><p>{row.company} · {row.type}</p></div><span>{row.date}</span>
+    </article>)}</div>
+    <a class="resume panel" href="https://drive.google.com/file/d/1sieQVdIwavPpPFYnB3krBDcVNjzebXgc/view?usp=sharing">*For My Education. Refer my Resume. ↗</a>
+  </section>
+  <section id="process" class="frame section">
+    <header class="section-head"><p class="pill">How it works</p><h2 data-reveal>{home.process_title}</h2><p>{home.process_summary}</p></header>
+    <div class="carousel" data-carousel>
+      <div class="carousel-track" id="process-steps" tabindex="0" aria-label="Design process steps" data-cursor="drag">
+        {home.steps?.map((step, index) => <article class="panel step"><span class="step-icon" aria-hidden="true">{['↖', '☷', '✣', '↗'][index]}</span><span class="step-number">{index + 1}</span><h3>{step.title}</h3><p>{step.body}</p><span>Step {index + 1}</span></article>)}
+      </div>
+      <div class="carousel-actions"><button type="button" data-direction="-1" aria-label="Previous" aria-controls="process-steps">←</button><button type="button" data-direction="1" aria-label="Next" aria-controls="process-steps">→</button></div>
+    </div>
+    <div class="panel process-cta" data-reveal><div><h3>I am with you in every step</h3><p>Alongside you at each step for a seamless experience.</p></div><div class="actions"><a class="button" href="/projects">See All Projects</a><a class="button light" href="/contact">Contact Now</a></div></div>
+  </section>
+  <section id="services" class="frame section">
+    <header class="section-head"><p class="pill">Design Services</p><h2 data-reveal>{home.services_title}</h2><p>{home.services_summary}</p><a class="button light" href="/contact">Contact Now</a></header>
+    <div class="services-grid">{home.services?.map(service => <article class="panel service" data-reveal><h3>{service.title}</h3><p>{service.body}</p><PortfolioImage image={service.image} width={830} /></article>)}</div>
+    <article class="panel tools" data-reveal><h3>{home.tools_title}</h3><p>{home.tools_summary}</p><div class="toolstrip"><div class="toolstrip-track">{home.tools?.map(tool => <div><PortfolioImage image={tool.image} width={80} /></div>)}{home.tools?.map(tool => <div aria-hidden="true"><PortfolioImage image={tool.image} width={80} /></div>)}</div></div></article>
+  </section>
+  <section id="projects" class="frame section">
+    <header class="section-head latest-head" data-cursor-swarm={swarm ? '' : undefined}>{swarm && <canvas aria-hidden="true"></canvas>}<p class="pill">Projects</p><h2 data-reveal>{home.latest_title}</h2><a class="button glow" href="/projects">↗ See All Projects</a></header>
+    <div class="project-grid">{projects.slice(0, 4).map(project => <ProjectTile project={project} />)}</div>
+  </section>
+  <section id="benefits" class="frame section">
+    <header id="benefits-1" class="section-head"><p class="pill">Why choose me</p><h2 data-reveal>{home.benefits_title}</h2><p>{home.benefits_summary}</p></header>
+    <div class="stack comparisons">{home.benefits?.map((row, index) => <article class="panel comparison" style={`--stack-offset:${index * 12}px`}><div><span aria-hidden="true">✓</span><h3>{row.title}</h3><p>{row.body}</p></div><div><span aria-hidden="true">×</span><h3>{row.alternative}</h3><p>{row.alternative_body}</p></div></article>)}</div>
+  </section>
+  <section id="faq-section" class="frame section faq-grid">
+    <div data-reveal><p class="pill">FAQ Section</p><h2>{home.faq_title}</h2><p>{home.faq_summary}</p>
+      <blockquote class="panel"><strong>{home.testimonial_author}</strong><p>{home.testimonial_company} · 4.8 ★</p><p>{home.testimonial_body}</p></blockquote>
+      <div class="actions"><a class="button" href="/projects">See All Projects</a><a class="button light" href="/contact">Contact Now</a></div>
+    </div>
+    <div>{home.faq?.map((row, index) => <details class="panel disclosure" open={index === 0}><summary>{row.title}<span aria-hidden="true">+</span></summary><p>{row.body}</p></details>)}</div>
+  </section>
+</Portfolio>

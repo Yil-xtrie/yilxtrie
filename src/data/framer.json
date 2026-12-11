@@ -1,0 +1,1464 @@
+{
+  "routes": [
+    "/",
+    "/projects",
+    "/contact",
+    "/projects/texsonics-web-design-and-brand-identity",
+    "/projects/logo-redesign-for-lr-king-transport-llc",
+    "/projects/snap-ar-hackathon-event-posters",
+    "/projects/athlete-magazine-cover-design",
+    "/projects/nexlibrary-landing-page",
+    "/projects/waves-hero-section-design",
+    "/projects/if-mortgages-were-coffee-orders-instagram-carousel",
+    "/projects/new-home-poster",
+    "/projects/gamepad-ui-ps5-xbox",
+    "/projects/interactive-3d-ocean-cube",
+    "/projects/oni-mask-concept-art",
+    "/projects/fork-lifter-concept-sketches",
+    "/projects/showtime-brochure",
+    "/projects/simple-email-newsletter-mockup",
+    "/projects/initial-logo-design-for-texsonics",
+    "/projects/simple-food-app-ui-figma",
+    "/projects/duper-tower-defence-game-event-poster",
+    "/projects/xr-studio-logo-design-and-business-card",
+    "/projects/corizo-graphic-design-works",
+    "/projects/celebration-on-poster-design",
+    "/projects/vr-chat-ui-concept",
+    "/projects/strange-store-title-card-copy",
+    "/projects/the-respected-shaft-title-card",
+    "/projects/yil-xtrie-logo-design"
+  ],
+  "projects": [
+    {
+      "slug": "texsonics-web-design-and-brand-identity",
+      "title": "Texsonics Web Design And Brand Identity",
+      "description": "This Project contains the first web design and logo design for Texsonics Systems",
+      "services": "Website design, Branding",
+      "tools": "Illustrator, figma, Lovable",
+      "value": "freelance",
+      "timeline": "January 2026",
+      "tags": [
+        "Web Design",
+        "Logo Design"
+      ],
+      "cover": {
+        "url": "https://framerusercontent.com/images/UATtIWvSk9QR64Zpp0Tt4kbw.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/1sdEZAUCzKIsVaD5F7GsR36gNPs.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/1sdEZAUCzKIsVaD5F7GsR36gNPs.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/w4QLEaNCncrC0DS1kHuA9SMwFo.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/q22nwMujTM6FQGZp0Wyqs90NoA.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/mH6MaJGzJzRWyDBGmVAvwuwVPo.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://texsonics.net",
+      "related": [
+        "logo-redesign-for-lr-king-transport-llc",
+        "snap-ar-hackathon-event-posters"
+      ],
+      "seo": {
+        "title": "Project - Texsonics Web Design And Brand Identity",
+        "description": "This Project contains the first web design and logo design for Texsonics Systems",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "logo-redesign-for-lr-king-transport-llc",
+      "title": "Logo Redesign for LR King Transport LLC",
+      "description": "Services",
+      "services": "Logo design",
+      "tools": "Photoshop, illustrator",
+      "value": "Competition",
+      "timeline": "December 2025",
+      "tags": [
+        "Logo Design",
+        "Graphic design"
+      ],
+      "cover": {
+        "url": "https://framerusercontent.com/images/qNwYjmQRmDnfL8xwV11ypS3t8.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/P3X6fRasX6BI9QhikuTlYpxCHL8.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/P3X6fRasX6BI9QhikuTlYpxCHL8.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/MRdg4IBU6O4566xclN6Q6xEU.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/239346133/Logo-Redesign-for-LR-King-Transport-LLC",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "snap-ar-hackathon-event-posters"
+      ],
+      "seo": {
+        "title": "Project - Logo Redesign for LR King Transport LLC",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "snap-ar-hackathon-event-posters",
+      "title": "Snap AR Hackathon Event Posters",
+      "description": "Services",
+      "services": "Poster design",
+      "tools": "Photoshop",
+      "value": "Event",
+      "timeline": "April 2025",
+      "tags": [
+        "Poster Design",
+        "Graphic design"
+      ],
+      "cover": {
+        "url": "https://framerusercontent.com/images/onQYLBDsUgwkiqJVehb44B90aE.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/hQecH0ipD8kYFQZf4iDxr5H8tM.jpg",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/hQecH0ipD8kYFQZf4iDxr5H8tM.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/atv1173gzXciGld7JtjuTc699A.png",
+          "alt": ""
+        }
+      ],
+      "live": "",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project -  Snap AR Hackathon Event Posters",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "athlete-magazine-cover-design",
+      "title": "Athlete Magazine Cover design",
+      "description": "Services",
+      "services": "Poster design",
+      "tools": "photoshop, canva",
+      "value": "freelance",
+      "timeline": "December 2025",
+      "tags": [
+        "Poster Design",
+        "Graphic Design"
+      ],
+      "cover": {
+        "url": "https://framerusercontent.com/images/UQSxMhesZM4qRl6lGPXK8lNNLQ.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/UQSxMhesZM4qRl6lGPXK8lNNLQ.png",
+        "alt": ""
+      },
+      "gallery": [],
+      "live": "https://www.behance.net/gallery/239345731/Athlete-Magazine-Cover-design",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Athlete Magazine Cover design",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "nexlibrary-landing-page",
+      "title": "NexLibrary Landing Page",
+      "description": "Services",
+      "services": "Web Design",
+      "tools": "Figma",
+      "value": "Internship",
+      "timeline": "November 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/m1U1dM51P0eYbvunZ6vzw0ZIcQ.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/m1U1dM51P0eYbvunZ6vzw0ZIcQ.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/KruVsrPpDUKRFZadPvqTOPDfE6Q.jpg",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.figma.com/proto/L4EgDRLY0etZ3Gq9rhIHuX/NexLibrary-Landing?node-id=2141-134&t=7iHlsWWTfGdq6umC-1&scaling=min-zoom&content-scaling=fixed&page-id=2129%3A18&starting-point-node-id=2141%3A134",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - NexLibrary Landing Page",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "waves-hero-section-design",
+      "title": "Waves Hero section design",
+      "description": "Services",
+      "services": "Web design",
+      "tools": "figma",
+      "value": "Internship task",
+      "timeline": "November 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/OBdqIQcBsvSMwGFSCQJxmcE0ac.jpg",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/OBdqIQcBsvSMwGFSCQJxmcE0ac.jpg",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/UuIXGyWHXPVT4XJUIozwwTKYb4.jpg",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.figma.com/design/OJV3tbiqTJXqvxhytFvnBJ/Mahilan-Wavess?node-id=0-1&t=mfzkS7GAOOWBpCyN-1",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Waves Hero section design",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "if-mortgages-were-coffee-orders-instagram-carousel",
+      "title": "If mortgages were coffee orders Instagram Carousel",
+      "description": "Services",
+      "services": "Graphic design",
+      "tools": "photoshop, illustrator",
+      "value": "internship",
+      "timeline": "November 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/hN3p8aOkybAErahwybkoRRUKeQ.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/hN3p8aOkybAErahwybkoRRUKeQ.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/OOtTuj0SvjpWbD2CbIXk5hw.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/H8ekXgtzPpqWG7OvPXSh3HppqQ.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/RTEoOpDEiJnssNX8DU5ySc65ue8.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/rStjZmd3Thqu0ngEhoKVdb1ZfrE.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/GwjWNGYkqiBn1cqFSB3WuOjCZo.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/byUI3XojleHJTKqDiDqCMOmww.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/wgLnWZ3z6U5RgIAfi80Jq7K526s.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/239026799/If-mortgages-were-coffee-orders-Instagram-Carousel",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - If mortgages were coffee orders Instagram Carousel",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "new-home-poster",
+      "title": "New Home Poster",
+      "description": "Services",
+      "services": "Poster design",
+      "tools": "photoshop, ai tools",
+      "value": "freelance",
+      "timeline": "November 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/KLnabx8fAO5iUiHrVvnKIUpRT4w.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/KLnabx8fAO5iUiHrVvnKIUpRT4w.png",
+        "alt": ""
+      },
+      "gallery": [],
+      "live": "https://www.behance.net/gallery/239023651/New-Home-Poster",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project -  New Home Poster",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "gamepad-ui-ps5-xbox",
+      "title": "GamePad UI PS5/XBOX",
+      "description": "Services",
+      "services": "UI design",
+      "tools": "Figma",
+      "value": "freelance, personal work",
+      "timeline": "October 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/4Q3TPxg0kFpevI7D6tV62stSUgQ.jpg",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/4Q3TPxg0kFpevI7D6tV62stSUgQ.jpg",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/OgTzwK2EaTmmLfeu9zHtTbwHuuw.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/vp9Qw9Y95blSoPWyOTPqNZKy7Wk.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/4HKjYay7eAUhv8o1FNH4fk9vICU.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/4aSCbbOTuAtNibtZrOTFSd7qEwM.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/wXKU3oZdEysv7zy3QmWsvrAEjxg.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/L6Ey9soPiRUV9W9DjxUhZEB0O0.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/237073139/GamePad-UI-PS5XBOX",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - GamePad UI PS5/XBOX",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "interactive-3d-ocean-cube",
+      "title": "Interactive 3D Ocean Cube",
+      "description": "Services",
+      "services": "3D",
+      "tools": "Spline3D, Blender",
+      "value": "Personal work",
+      "timeline": "September 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/tSozUlKElDUHnh1WbuoCHZxSFw.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/tSozUlKElDUHnh1WbuoCHZxSFw.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/eNKlGRXUMd9ht39ZfmHz5FInzw.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/237071219/Interactive-3D-Ocean-Cube",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Interactive 3D Ocean Cube",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "oni-mask-concept-art",
+      "title": "Oni Mask Concept Art",
+      "description": "Services",
+      "services": "Concept art",
+      "tools": "Clip studio paint",
+      "value": "Personal work",
+      "timeline": "October 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/u7NKw2Bp2A8ax4hA0gXppbPV8.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/u7NKw2Bp2A8ax4hA0gXppbPV8.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/KuiclMhAvGlimUJlgqUCI2FakNw.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/237070253/Oni-Mask-Concept-Art",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Oni Mask Concept Art",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "fork-lifter-concept-sketches",
+      "title": "Fork lifter Concept Sketches",
+      "description": "Services",
+      "services": "concept art sketch",
+      "tools": "clip studio paint",
+      "value": "personal work/freelance",
+      "timeline": "September 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/dOlwLf4SHfv0f4xuX0iZIsZ8.jpg",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/dOlwLf4SHfv0f4xuX0iZIsZ8.jpg",
+        "alt": ""
+      },
+      "gallery": [],
+      "live": "https://www.behance.net/gallery/237070419/Concept-Sketches",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project -  Fork lifter Concept Sketches",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "showtime-brochure",
+      "title": "Showtime Brochure",
+      "description": "This Brochure and Logo was designed for during my participation in the college level test for World skills selection in graphic design skill.",
+      "services": "Event",
+      "tools": "Illustrator",
+      "value": "",
+      "timeline": "October 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/m66wdEM3xsNzM5EtUyHfauSmJ8.jpg",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/m66wdEM3xsNzM5EtUyHfauSmJ8.jpg",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/GLTgWzcZUIjzu3R3Fur1rSe5F64.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/237067059/Showtime-Brochure",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Showtime Brochure",
+        "description": "This Brochure and Logo was designed for during my participation in the college level test for World skills selection in graphic design skill. ",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "simple-email-newsletter-mockup",
+      "title": "Simple Email newsletter Mockup",
+      "description": "Services",
+      "services": "Email newsletter",
+      "tools": "Figma, Photoshop",
+      "value": "Personal work",
+      "timeline": "October 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/QQfQElam9S5B3LzYk4RryM1OO8.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/QQfQElam9S5B3LzYk4RryM1OO8.png",
+        "alt": ""
+      },
+      "gallery": [],
+      "live": "https://www.figma.com/proto/xhNQHFKvbKZgADMn0H5vTF/Codsoft-Intership?node-id=28-10&t=OAhN18LwwCkQdAfj-1",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Simple Email newsletter Mockup",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "initial-logo-design-for-texsonics",
+      "title": "Initial Design For Texsonics",
+      "description": "Services",
+      "services": "Logo Design",
+      "tools": "Illustrator",
+      "value": "freelance",
+      "timeline": "june 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/iNJregsSjJ4IqsZMXFcjl1OYIs.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/iNJregsSjJ4IqsZMXFcjl1OYIs.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/NODTwlhDZZEEyPJmItPGcyisz6A.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/228397543/Texsonics-Systems-Logo-Design",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Initial Design For Texsonics",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "simple-food-app-ui-figma",
+      "title": "Simple Food App UI Figma",
+      "description": "Services",
+      "services": "UI Design",
+      "tools": "Figma",
+      "value": "personal",
+      "timeline": "june 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/qyFqqamSLswUi9qEuv9drntA1w.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/qyFqqamSLswUi9qEuv9drntA1w.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/iBEqc6ysSB3IUkOBfM4iM7kKA4.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/H60KwCwJhUXNiCevdZ8VNr3zJ5Y.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.figma.com/proto/xhNQHFKvbKZgADMn0H5vTF/Codsoft-Intership?node-id=34-390&t=YfDt8Psvr4oKn7jR-1",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Simple Food App UI Figma",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "duper-tower-defence-game-event-poster",
+      "title": "Duper Tower Defence game Event Poster",
+      "description": "Services",
+      "services": "Poster Design",
+      "tools": "Photoshop",
+      "value": "Event, frelance",
+      "timeline": "june 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/mAvpNnGCY8caizCMv2FrCfmPcQ.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/mAvpNnGCY8caizCMv2FrCfmPcQ.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/WQgrOM41D8qRSoWn7fFfUVc9I.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/228394745/Duper-Tower-Defence-game-Event-Poster",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Duper Tower Defence game Event Poster",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "xr-studio-logo-design-and-business-card",
+      "title": "XR Studio Logo Design and Business Card",
+      "description": "Services",
+      "services": "Logo Design, Business Card",
+      "tools": "Photoshop",
+      "value": "Freelance",
+      "timeline": "June 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/hnjTC1nO7s8tIU8OVoOS0KQnRQ.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/hnjTC1nO7s8tIU8OVoOS0KQnRQ.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/RSLdbRvP27abrQseUnioVRz9DY.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/gLN9QOJc9sm7ib3tGP47zCylYb0.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/228393633/XR-Studio-Logo-Design-and-Business-Card",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - XR Studio Logo Design and Business Card",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "corizo-graphic-design-works",
+      "title": "Corizo Graphic design works",
+      "description": "I am listing a few of my Graphic design works I did during my internship at Corizo.",
+      "services": "Poster Design, Banding",
+      "tools": "Photoshop",
+      "value": "Internship",
+      "timeline": "March, 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/3K8BVBPZhZZjsNjtIMNs8Fuwtd0.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/3K8BVBPZhZZjsNjtIMNs8Fuwtd0.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/DdtaxFKjd49AvpZYjoTl3RFSl3Q.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/4Xbhtm1cqBbeYzMaFJEu3FX1uFs.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/EKBvKk5qxDFm0kujWGx3rr6ItuQ.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/220588739/Graphic-design-Major-Project-for-Corizo",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Corizo Graphic design works",
+        "description": "I am listing a few of my Graphic design works I did during my internship at Corizo.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "celebration-on-poster-design",
+      "title": "Celebration On! Poster Design",
+      "description": "This poster was designed for during my participation in the college level test for World skills selection in graphic design skill.",
+      "services": "",
+      "tools": "",
+      "value": "Personal Work",
+      "timeline": "March, 2025",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/ogMMiHxRoZMjTdjEL5ppgNxDaEQ.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/ogMMiHxRoZMjTdjEL5ppgNxDaEQ.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/LeOrUdKvzm3iwc1TXYBs5w6SVI.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/219420191/Poster-Design-Minor-For-Corizo",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Celebration On! Poster Design",
+        "description": "This poster was designed for during my participation in the college level test for World skills selection in graphic design skill. ",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "vr-chat-ui-concept",
+      "title": "VR Chat Ui concept",
+      "description": "A Concept Design made for how a chat section would look like in a game.",
+      "services": "UI",
+      "tools": "Figma",
+      "value": "Personal",
+      "timeline": "2024",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/a4E0dFBG4tBCQjYdkSPKxSorEQo.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/a4E0dFBG4tBCQjYdkSPKxSorEQo.png",
+        "alt": ""
+      },
+      "gallery": [],
+      "live": "",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - VR Chat Ui concept",
+        "description": "A Concept Design made for how a chat section would look like in a game.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "strange-store-title-card-copy",
+      "title": "Strange Store title Card Copy",
+      "description": "This is a personal work containing a title card design of the title \"Strange Store\"",
+      "services": "Title Card Design",
+      "tools": "Photoshop",
+      "value": "Personal Work",
+      "timeline": "2024",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/DDpe50l3Pa1UGyfpllUlREF1R0.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/DDpe50l3Pa1UGyfpllUlREF1R0.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/kUdYbARrr9kA4GPZ9QLbBue6I.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/193873741/Title-Cards-Designs",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Strange Store title Card Copy",
+        "description": "This is a personal work containing a title card design of the title \"Strange Store\"",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "the-respected-shaft-title-card",
+      "title": "The respected shaft title card",
+      "description": "This is a personal work containing a title card design of the title \"The respected shaft title card\"",
+      "services": "Title Card Design",
+      "tools": "Photoshop",
+      "value": "Personal Work",
+      "timeline": "2024",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/iOmnqvNcqaWrvFHaPUc0ZeQvTQ.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/iOmnqvNcqaWrvFHaPUc0ZeQvTQ.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/fUGiwgCTNUr1l9aPFjpEJKSeW0Y.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/PysDoH7vPlCQ9hhtaWueFwnatk.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/lo886nfJSF5mWMxXT4baqksTU.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/5VKIsc3xIDY72D8hXz0GexUAWmA.png",
+          "alt": ""
+        }
+      ],
+      "live": "https://www.behance.net/gallery/193873741/Title-Cards-Designs",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - The respected shaft title card",
+        "description": "This is a personal work containing a title card design of the title \"The respected shaft title card\"",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    },
+    {
+      "slug": "yil-xtrie-logo-design",
+      "title": "Yil Xtrie Logo Design",
+      "description": "Services",
+      "services": "Logo Design",
+      "tools": "Photoshop",
+      "value": "Personal work",
+      "timeline": "2023",
+      "tags": [],
+      "cover": {
+        "url": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png",
+        "alt": ""
+      },
+      "card": {
+        "url": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "url": "https://framerusercontent.com/images/coZ7erjBDPCPDi2X1bNqfleC0fc.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/b0F5Sl4lDQieUdj21uA7dRxIVac.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/W8GoYQUc5hX4QTwdh72SbrtdT3E.png",
+          "alt": ""
+        },
+        {
+          "url": "https://framerusercontent.com/images/atGvVoaES1jT2B0jhmEOYbmiY.png",
+          "alt": ""
+        }
+      ],
+      "live": "",
+      "related": [
+        "texsonics-web-design-and-brand-identity",
+        "logo-redesign-for-lr-king-transport-llc"
+      ],
+      "seo": {
+        "title": "Project - Yil Xtrie Logo Design",
+        "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+        "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+      },
+      "anchors": [
+        "project-detailed",
+        "projects"
+      ]
+    }
+  ],
+  "home": {
+    "hero": [
+      "Designer",
+      "Mahilan Manuel D",
+      "I’m a versatile designer specializing in graphic, web, product design , UIUX and 3D Modelling. Let’s build something great!",
+      "See All Projects",
+      "Contact Now",
+      "“Design that feels effortless.”",
+      "“Motion with a purpose.”"
+    ],
+    "heroSlugs": [
+      "texsonics-web-design-and-brand-identity",
+      "logo-redesign-for-lr-king-transport-llc",
+      "athlete-magazine-cover-design",
+      "snap-ar-hackathon-event-posters"
+    ],
+    "heroBackground": {
+      "url": "https://framerusercontent.com/images/q3gTUOBoxKAobXGtZtKxUomvqTc.jpeg",
+      "alt": ""
+    },
+    "logo": {
+      "url": "https://framerusercontent.com/images/hvMUi7u9nqbcnhsKWCb59LXTlc.png",
+      "alt": ""
+    },
+    "about": [
+      "Passionate about crafting beautiful and functional",
+      "Product‑minded UI/UX designer with a strong 3D background, creating stylized and game‑ready assets alongside brand and digital experiences. I build detailed 3D models, environments, and assets in Blender and Unreal Engine, while design websites, interfaces, and brand visuals that balance clarity, storytelling, and aesthetics.",
+      "My experience spans Unreal Engine game prototypes, 2D concept art, to brand‑focused graphic and web design, which helps me think in both systems and scenes. Whether it is a landing page, dashboard, or 3D asset, the goal is always work that feels intentional, usable, and visually impactful.",
+      "Product Design",
+      "UX Design",
+      "UI Design",
+      "Framer",
+      "Brand Identity",
+      "Graphic Design",
+      "3D Modeller",
+      "Game UI",
+      "Landing Pages",
+      "Visual Content Creation",
+      "No-Code",
+      "Figma",
+      "About me",
+      "Available for work",
+      "- Yil Xtrie -",
+      "Hello I am Mahilan Manuel D",
+      "Product‑focused UI/UX & 3D Generalist from India.",
+      "Connect with me",
+      "Aspiring 3D Modeller with a growing portfolio in stylized and game-ready assets, complemented by a strong background in graphic design, UIUX and visual communication. I specialize in creating detailed 3D models, environments, and assets using Blender and Unreal Engine, while applying design principles to enhance clarity, aesthetics, storytelling Graphic design and UIUX projects",
+      "My experience spans unreal engine game development, 2D concept art, and brand-focused graphic design—allowing me to approach modeling with both technical precision and creative depth. Whether crafting immersive 3D worlds or designing compelling visuals, I’m driven to produce work that is both visually impactful and purposefully designed.",
+      "I'm currently focusing on Enhancing my UIUX and Graphic design Skills.",
+      "Branding",
+      "Animations",
+      "Interaction Design",
+      "Webflow",
+      "UX Research",
+      "Front-End Development",
+      "Recent Experiences",
+      "IT & Digital Operations Executive (Product Design)",
+      "Texsonics Systems",
+      "Hybrid",
+      "Jan 2024 - Now",
+      "UX/UI & Graphic Designer",
+      "Launzr",
+      "Intern",
+      "Nov - Dec 2025",
+      "Graphic Designer",
+      "Corizo",
+      "Jan - Mar 2025",
+      "UX/UI Design",
+      "Codsoft",
+      "Oct - Nov 2024",
+      "*For My Education. Refer my Resume."
+    ],
+    "profile": {
+      "url": "https://framerusercontent.com/images/rRdruQ1lGafeaAFKvzlJuZtOx8.jpg",
+      "alt": ""
+    },
+    "experience": [
+      {
+        "title": "IT & Digital Operations Executive (Product Design)",
+        "company": "Texsonics Systems",
+        "type": "Hybrid",
+        "date": "Jan 2024 - Now",
+        "image": {
+          "url": "https://framerusercontent.com/images/VdoX2sMptNWfvIUd227CtjatI.png",
+          "alt": ""
+        }
+      },
+      {
+        "title": "UX/UI & Graphic Designer",
+        "company": "Launzr",
+        "type": "Intern",
+        "date": "Nov - Dec 2025",
+        "image": {
+          "url": "https://framerusercontent.com/images/XaBkUMZhHRSzkc2iFOPpOkBIL0I.jpg",
+          "alt": ""
+        }
+      },
+      {
+        "title": "Graphic Designer",
+        "company": "Corizo",
+        "type": "Intern",
+        "date": "Jan - Mar 2025",
+        "image": {
+          "url": "https://framerusercontent.com/images/e4CdgxjSDPl5ZGFEjegyMheFwMA.jpg",
+          "alt": ""
+        }
+      },
+      {
+        "title": "UX/UI Design",
+        "company": "Codsoft",
+        "type": "Intern",
+        "date": "Oct - Nov 2024",
+        "image": {
+          "url": "https://framerusercontent.com/images/xlpO3wZ7AdrSWORduuzH8Cc3uM.jpg",
+          "alt": ""
+        }
+      }
+    ],
+    "process": [
+      "How it works",
+      "Process Is Everything",
+      "Simple, streamlined process is what get's you results",
+      "1",
+      "Let's Get In Touch",
+      "Start by reaching out through our contact page. Fill out the form or book a call to discuss your project, goals, and ideas.",
+      "Step 1",
+      "2",
+      "Grab Your Designs",
+      "Tell me your unique vision, and I’ll create stunning, functional designs that perfectly align with your goals",
+      "Step 2",
+      "3",
+      "Kickstart Development",
+      "I expertly transform your designs into a powerful, scalable solution, fully ready to launch",
+      "Step 3",
+      "4",
+      "And Hand Over",
+      "Receive a fully tested, polished, and high-quality product tailored to your needs with ongoing support",
+      "Step 4",
+      "I am with you in every step",
+      "alongside you at each step for seamless experience",
+      "See All Projects",
+      "Contact Now"
+    ],
+    "services": [
+      "Design Services",
+      "Explore a suite of design services to elevate your brand.",
+      "Contact Now",
+      "From interfaces to 3D, here’s how I can help your product and brand.",
+      "Website Design",
+      "Designing breathtaking, user-centric websites that boost engagement, conversions, and growth, perfectly aligned with your brand",
+      "Graphic Design",
+      "Crafting bold, engaging, and versatile graphic designs that elevate your brand and captivate your audience",
+      "Logo Design",
+      "Crafting distinctive, scalable, and impactful logos that embody your brand’s identity and vision",
+      "UI/UX Design",
+      "UI/UX for web, apps, games, and AR/VR—focused on clarity, usability, and feel.",
+      "Manga Lettering",
+      "Tailored typography and English lettering crafted for manga and comics to keep it readable and on‑voice.",
+      "3D Design",
+      "Designing 3D concept art, stylized assets, environments, and visuals for your projects.",
+      "Creative Direction",
+      "Game UIs",
+      "Landing pages",
+      "Brand Identity",
+      "Framer Design",
+      "Posters",
+      "Visual Content Creation",
+      "Packaging Design",
+      "Copy Writing",
+      "Design Consulting",
+      "Pitch Deck Design",
+      "Carousel Designs",
+      "Toolstack Expertise",
+      "Hands-on with a versatile toolkit spanning design, prototyping, and 3D from design suites to support end‑to‑end real‑time engines and product workflows."
+    ],
+    "serviceImages": [
+      {
+        "url": "https://framerusercontent.com/images/haY7RUVu3k0MeUNWlPFKzc3Zbs.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/m7vRHyTCUj5pOKLF21Snb7VFhU.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/2bxNaeD0psdmquDFegIkU9hjGU.jpg",
+        "alt": ""
+      }
+    ],
+    "tools": [
+      {
+        "url": "https://framerusercontent.com/images/Pxfjp142gBOSoN5QAIirhUygA.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/Gp9f5xlIaLvbm57XPbt97G7O8M.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/hb9h8zraY7pLvUIhrixjaFHpJLQ.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/RNSFQKwff4ddYSwt40cYR5O1H5U.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/d8F2mKwloCaOe9ppv1eCSnDUo.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/diWR34IfleSynN70nEsMp6AsEg.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/oY8kSC8thZEWgxVa9UVnbAlPnxI.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/HmBMlHkeEZXQBLyDiqXgKUV3Oo.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/aAf8iwcgNU6OZnnrIsxtGGm3K0.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/YTxqXRBunPnXUWmosrrnwi7MSc.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/pTESnZVJS98qrtSNwERSKZx158.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/1bSfaYGysMdI2hYhHbTpzQ3mYOQ.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/O9PTTSo3NzmnjGp4VnRLw1LrQ.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/dScbuNomLhHS9hKSgdcd1LKA.png",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/Vp7IYY4ufsTijp8Jsg19dhRgx8.webp",
+        "alt": ""
+      },
+      {
+        "url": "https://framerusercontent.com/images/XPbiz66xdkvh4q8dqilfl6zTYw.png",
+        "alt": ""
+      }
+    ],
+    "benefits": [
+      "Why choose me",
+      "Why me as Design Partner",
+      "Why Partner with Me for the Design Excellence",
+      "Skilled Professional",
+      "Gain access to top-tier talent with years of experience, ensuring flawless execution",
+      "Amateur Designer",
+      "Lack of experience may result in design inconsistencies and overlooked details",
+      "Future-Ready Designs",
+      "Crafting modern, scalable designs that grow with your business and stay ahead of trends.",
+      "Outdated Concepts",
+      "Stale designs that don’t reflect current trends or your evolving brand narrative.",
+      "Client-Centric Collaboration",
+      "Your vision leads the way — I work closely with you to bring ideas to life with precision and creativity.",
+      "Detached Communication",
+      "Lack of collaboration and poor feedback loops can result in misaligned outcomes.",
+      "Timely Project Tracking",
+      "Stay informed with regular progress updates and timely deliverables",
+      "Unstructured & Unreliable Work",
+      "Inconsistent timelines and last-minute changes can compromise quality"
+    ],
+    "faq": [
+      "FAQ Section",
+      "Questions, Answers",
+      "Get quick answers to your most pressing questions",
+      "Dharmar R",
+      "Texsonics",
+      "Exceptional creativity and attention to detail! The final product not only looks great but also enhances user engagement",
+      "See All Projects",
+      "Contact Now",
+      "What services do you offer?",
+      "I specialize in web design, branding, UI/UX, 3D Model Design and Framer development, creating modern, user-friendly experiences tailored to your needs",
+      "How do I start working with you?",
+      "What design tools do you use?",
+      "How long does a project take?",
+      "Do you provide revisions?",
+      "What industries do you work with?",
+      "What is your pricing structure?"
+    ],
+    "footer": [
+      "Reach out anytime",
+      "Let’s Stay Connected",
+      "Got questions or want to collaborate? Feel free to reach out—We are open to new projects or just a casual chat!",
+      "Contact Me",
+      "yilxtrie@gmail.com"
+    ],
+    "seo": {
+      "title": "Mahilan Manuel – Product, UI/UX & 3D Design Portfolio",
+      "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+      "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+    },
+    "anchors": [
+      "hero-section",
+      "one",
+      "about-me",
+      "about-me-1",
+      "about-me-2",
+      "process",
+      "services",
+      "projects",
+      "benefits",
+      "benefits-1",
+      "faq-section",
+      "half-fill-4",
+      "contact"
+    ]
+  },
+  "index": {
+    "copy": [
+      "Recent Projects",
+      "Elevating Brands to Drive Success and Impact",
+      "Contact Me",
+      "Full 3D Showcase",
+      "Behance",
+      "Web Design",
+      "Logo Design",
+      "Texsonics Web Design And Brand Identity",
+      "Graphic design",
+      "Logo Redesign for LR King Transport LLC",
+      "Poster Design",
+      "Snap AR Hackathon Event Posters",
+      "Graphic Design",
+      "Athlete Magazine Cover design",
+      "Load More"
+    ],
+    "seo": {
+      "title": "Mahilan Manuel – Product, UI/UX & 3D Design Portfolio",
+      "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+      "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+    },
+    "anchors": [
+      "project-details",
+      "contact"
+    ]
+  },
+  "contact": {
+    "copy": [
+      "Get in touch Now",
+      "Find the answers to our most common questions here, but if you still need help, feel free to contact me.",
+      "10+",
+      "Happy clients",
+      "₹50k",
+      "revenue added",
+      "4.5",
+      "Average Rating",
+      "Prefer to book a call ?",
+      "Call Me at +91 6381399961",
+      "Dharmar R",
+      "Texsonics Systems",
+      "Exceptional creativity and attention to detail! The final product not only looks great but also enhances user engagement",
+      "NAME",
+      "EMAIL",
+      "WEBSITE (optional)",
+      "BUDGET",
+      "MESSAGE",
+      "Send Your Message",
+      "(We will reach out to you within 24hrs )",
+      "yilxtrie@gmail.com"
+    ],
+    "budgets": [
+      "less than $2000",
+      "$2,000 - $5,000",
+      "$5,000 - $10,000",
+      "$10,000 - $15,000",
+      "$15,000+"
+    ],
+    "phone": "",
+    "seo": {
+      "title": "Mahilan Manuel – Product, UI/UX & 3D Design Portfolio",
+      "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+      "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+    }
+  },
+  "missing": {
+    "copy": [
+      "Services",
+      "Projects",
+      "Contact",
+      "Resume",
+      "404",
+      "Whoa!",
+      "That didn’t work out.",
+      "The page you are looking for either doesn’t exist or currently not available",
+      "Go to homepage",
+      "Reach out anytime",
+      "Let’s Stay Connected",
+      "Got questions or want to collaborate? Feel free to reach out—We are open to new projects or just a casual chat!",
+      "Contact Me",
+      "yilxtrie@gmail.com",
+      "Let's Connect",
+      "Let's Grow Together",
+      "UIUX Designs",
+      "Starting from ₹7,999",
+      "Showcasing sleek, high-performance designs tailored for impact",
+      "Framer Development",
+      "Starting from ₹8,999",
+      "Building visually stunning, user-focused websites that elevate brands.",
+      "Graphic Designs",
+      "Starting from ₹599",
+      "Showcase stunning visuals that catches eyes.",
+      "3D Designes",
+      "Starting from ₹4,999",
+      "Get you tailor made design ready for your games and animations",
+      "See All Projects",
+      "Get Started Now",
+      "-Yil Xtrie -"
+    ],
+    "seo": {
+      "title": "Mahilan Manuel – Product, UI/UX & 3D Design Portfolio",
+      "description": "UI/UX and 3D design portfolio of Mahilan Manuel from India—covering product design, branding, and stylized 3D work for web, apps, and game projects.",
+      "image": "https://framerusercontent.com/images/uSx1r36BwpG2Mx8EtDEJPS6ZF4.png"
+    }
+  }
+}
