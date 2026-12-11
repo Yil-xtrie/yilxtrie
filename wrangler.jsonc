@@ -32,6 +32,7 @@
 	"env": {
 		"preview": {
 			"name": "yilxtrie-preview",
+			"kv_namespaces": [{"binding": "SESSION", "id": "3ab0565e9e374cf9ba0237a2719d8463"}],
 			"d1_databases": [{"binding": "DB", "database_name": "yilxtrie-preview"}],
 			"r2_buckets": [{"binding": "MEDIA", "bucket_name": "yilxtrie-media-preview"}],
 			"durable_objects": {"bindings": [{"name": "EMDASH_ROOMS", "class_name": "EmDashRoom"}]},
